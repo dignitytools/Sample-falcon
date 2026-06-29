@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products &amp; Catalog | Festo, Genetics &amp; Pole Tools — Falcon Industries</title>
+  <meta name="description" content="Browse the Falcon Industries catalog of Festo pneumatic cylinders, valves, fittings, FRL units, Genetics equipment and industrial pole tools. Filter by brand and request a quote." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="Falcon Industries home">
+        <span class="logo-mark"><i class="fa-solid fa-feather-pointed"></i></span>
+        <span>
+          <span class="logo-text">Falcon<span>Industries</span></span>
+          <span class="logo-sub">Pneumatics &amp; Pole Tools</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="festo.html">Festo</a>
+        <a href="genetics.html">Genetics</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ PAGE BANNER ============ -->
+  <section class="page-banner">
+    <h1>Products &amp; Catalog</h1>
+    <p>Pneumatic cylinders, valves, fittings, FRL units, pole tools and accessories — filter by brand and enquire.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Products</div>
+  </section>
+  <hr class="divider" />
+
+  <!-- ============ PRODUCT GRID + FILTER ============ -->
+  <section class="section bg-grey">
+    <div class="container">
+      <span class="eyebrow">Our Catalog</span>
+      <h2 class="section-title">Industrial Pneumatics &amp; Pole Tools</h2>
+      <p class="section-subtitle">Use the filters to narrow the catalog by brand. Every item is genuine and available for bulk supply.</p>
+
+      <!-- Filter buttons (JS powered) -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="festo">Festo</button>
+        <button class="filter-btn" data-filter="genetics">Genetics</button>
+        <button class="filter-btn" data-filter="pole">Pole Tools</button>
+      </div>
+
+      <div class="grid grid-3" id="product-grid">
+        <!-- FESTO -->
+        <article class="product-card reveal" data-brand="festo">
+          <div class="pimg"><img src="https://placehold.co/400x300/0066b3/FFFFFF?text=Pneumatic+Cylinder" alt="Festo pneumatic cylinder" /><span class="brand-tag brand-festo">Festo</span></div>
+          <div class="pbody"><h3>Pneumatic Cylinders</h3><p class="spec">Compact &amp; standard cylinders · Ø8–100 mm · ISO 15552 / 21287</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="festo">
+          <div class="pimg"><img src="https://placehold.co/400x300/0066b3/FFFFFF?text=Solenoid+Valves" alt="Festo solenoid valves" /><span class="brand-tag brand-festo">Festo</span></div>
+          <div class="pbody"><h3>Solenoid Valves</h3><p class="spec">3/2 &amp; 5/2 way · valve terminals · 24V DC / 230V AC coils</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="festo">
+          <div class="pimg"><img src="https://placehold.co/400x300/0066b3/FFFFFF?text=FRL+Units" alt="Festo air preparation FRL units" /><span class="brand-tag brand-festo">Festo</span></div>
+          <div class="pbody"><h3>FRL Air Units</h3><p class="spec">Filter–Regulator–Lubricator · MS &amp; LFR series · up to 16 bar</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="festo">
+          <div class="pimg"><img src="https://placehold.co/400x300/0066b3/FFFFFF?text=Fittings+%26+Tubing" alt="Festo push-in fittings and tubing" /><span class="brand-tag brand-festo">Festo</span></div>
+          <div class="pbody"><h3>Fittings &amp; Tubing</h3><p class="spec">Push-in fittings · PU/PA tubing · 4–16 mm · QS series</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+
+        <!-- GENETICS -->
+        <article class="product-card reveal" data-brand="genetics">
+          <div class="pimg"><img src="https://placehold.co/400x300/17C3B2/FFFFFF?text=Air+Compressor+Kit" alt="Genetics pneumatic air preparation kit" /><span class="brand-tag brand-genetics">Genetics</span></div>
+          <div class="pbody"><h3>Air Preparation Kits</h3><p class="spec">Heavy-duty regulators &amp; filters · industrial duty cycle</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="genetics">
+          <div class="pimg"><img src="https://placehold.co/400x300/17C3B2/FFFFFF?text=Pneumatic+Actuators" alt="Genetics pneumatic rotary actuators" /><span class="brand-tag brand-genetics">Genetics</span></div>
+          <div class="pbody"><h3>Rotary Actuators</h3><p class="spec">Rack-and-pinion &amp; vane type · 90°–180° · corrosion resistant</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="genetics">
+          <div class="pimg"><img src="https://placehold.co/400x300/17C3B2/FFFFFF?text=Couplers+%26+Hoses" alt="Genetics quick couplers and hoses" /><span class="brand-tag brand-genetics">Genetics</span></div>
+          <div class="pbody"><h3>Couplers &amp; Hoses</h3><p class="spec">Quick-release couplers · reinforced hoses · high flow</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+
+        <!-- POLE TOOLS -->
+        <article class="product-card reveal" data-brand="pole">
+          <div class="pimg"><img src="https://placehold.co/400x300/FF7F11/FFFFFF?text=Extension+Pole+Tool" alt="Long-reach extension pole tool" /><span class="brand-tag brand-pole">Pole Tools</span></div>
+          <div class="pbody"><h3>Telescopic Pole Tools</h3><p class="spec">Reach 2–8 m · lightweight alloy · interchangeable heads</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="pole">
+          <div class="pimg"><img src="https://placehold.co/400x300/FF7F11/FFFFFF?text=Pole+Tool+Heads" alt="Pole tool interchangeable head attachments" /><span class="brand-tag brand-pole">Pole Tools</span></div>
+          <div class="pbody"><h3>Tool Head Attachments</h3><p class="spec">Hooks, blades, brushes &amp; sockets · quick-lock fitting</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="pole">
+          <div class="pimg"><img src="https://placehold.co/400x300/FF7F11/FFFFFF?text=Insulated+Pole" alt="Insulated pole tool for electrical maintenance" /><span class="brand-tag brand-pole">Pole Tools</span></div>
+          <div class="pbody"><h3>Insulated Poles</h3><p class="spec">Dielectric rated · for safe live-line maintenance</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="pole">
+          <div class="pimg"><img src="https://placehold.co/400x300/FF7F11/FFFFFF?text=Accessories+Kit" alt="Pole tool accessories storage kit" /><span class="brand-tag brand-pole">Pole Tools</span></div>
+          <div class="pbody"><h3>Accessories &amp; Kits</h3><p class="spec">Storage bags, adapters &amp; safety straps · field-ready</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+        <article class="product-card reveal" data-brand="festo">
+          <div class="pimg"><img src="https://placehold.co/400x300/0066b3/FFFFFF?text=Sensors+%26+Switches" alt="Festo proximity sensors and switches" /><span class="brand-tag brand-festo">Festo</span></div>
+          <div class="pbody"><h3>Sensors &amp; Switches</h3><p class="spec">Proximity &amp; reed switches · cylinder mount · PNP/NPN</p><a href="contact.html" class="btn btn-teal">Enquire</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section bg-blue text-center">
+    <div class="container">
+      <h2>Need a Bulk Quote or Custom Spec?</h2>
+      <p style="max-width:600px;margin:0.75rem auto 1.8rem;color:#dbe8f0">Send us your BOM or requirement list — our engineers will respond fast.</p>
+      <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-file-lines"></i> Request a Quote</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="logo-mark"><i class="fa-solid fa-feather-pointed"></i></span>
+            <span><span class="logo-text">Falcon<span>Industries</span></span></span>
+          </a>
+          <p>Your authorized B2B partner for Festo pneumatic systems, Genetics equipment and industrial pole tools.</p>
+          <div class="foot-badges">
+            <span class="foot-badge">Festo Dealer</span>
+            <span class="foot-badge">Genetics Partner</span>
+            <span class="foot-badge">ISO 9001</span>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Brands</h4>
+          <ul class="footer-links">
+            <li><a href="festo.html">Festo Pneumatics</a></li>
+            <li><a href="genetics.html">Genetics Products</a></li>
+            <li><a href="products.html">Pole Tools</a></li>
+            <li><a href="products.html">FRL Units</a></li>
+            <li><a href="products.html">Valves &amp; Fittings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="contact-line"><i class="fa-solid fa-location-dot"></i><span>Plot 24, Industrial Estate, Sector 9, Pune 411019, India</span></div>
+          <div class="contact-line"><i class="fa-solid fa-phone"></i><span>+91 20 1234 5678</span></div>
+          <div class="contact-line"><i class="fa-solid fa-envelope"></i><span>sales@falconindustries.example</span></div>
+          <div class="social">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Falcon Industries. All rights reserved.</span>
+        <span>Festo&reg; and Genetics&reg; are trademarks of their respective owners.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

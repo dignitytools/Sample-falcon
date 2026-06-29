@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Get a Quote | Falcon Industries</title>
+  <meta name="description" content="Contact Falcon Industries for a quote on Festo pneumatic systems, Genetics equipment and pole tools. Address, phone, email, business hours and enquiry form." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="Falcon Industries home">
+        <span class="logo-mark"><i class="fa-solid fa-feather-pointed"></i></span>
+        <span>
+          <span class="logo-text">Falcon<span>Industries</span></span>
+          <span class="logo-sub">Pneumatics &amp; Pole Tools</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="festo.html">Festo</a>
+        <a href="genetics.html">Genetics</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="btn btn-primary active">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ PAGE BANNER ============ -->
+  <section class="page-banner">
+    <h1>Get in Touch</h1>
+    <p>Request a quote or speak with our application engineers — we respond fast.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+  </section>
+  <hr class="divider" />
+
+  <!-- ============ CONTACT SPLIT LAYOUT ============ -->
+  <section class="section bg-grey">
+    <div class="container">
+      <div class="contact-split" style="border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(10,61,98,0.18)">
+
+        <!-- INFO SIDE -->
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <p style="color:#dbe8f0;margin-top:0.5rem">Reach out for pricing, technical advice or bulk supply enquiries.</p>
+
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><div class="label">Address</div><p>Plot 24, Industrial Estate, Sector 9, Pune 411019, Maharashtra, India</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><div class="label">Phone</div><p>+91 20 1234 5678 · +91 98765 43210</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><div class="label">Email</div><p>sales@falconindustries.example</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><div class="label">Business Hours</div><p>Mon–Sat: 9:00 AM – 6:30 PM<br />Sunday: Closed</p></div></div>
+
+          <div class="social">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- FORM SIDE -->
+        <div class="contact-form">
+          <h2>Request a Quote</h2>
+          <p style="color:var(--muted);margin-bottom:1.5rem">Fill in the details below and our team will get back to you within one business day.</p>
+          <form id="quote-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Company name" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 ..." />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="interest">Product Interest</label>
+              <select id="interest" name="interest">
+                <option value="">Select a category</option>
+                <option>Festo Pneumatic Systems</option>
+                <option>Genetics Products</option>
+                <option>Pole Tools</option>
+                <option>Valves &amp; Fittings</option>
+                <option>FRL Units</option>
+                <option>Bulk / Project Supply</option>
+                <option>Technical Support</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us about your requirement, quantities or application..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Enquiry</button>
+            <p class="form-note">* Required fields. We respect your privacy and never share your details.</p>
+            <div class="form-success"><i class="fa-solid fa-circle-check"></i> Thank you! Your enquiry has been received — our team will contact you within one business day.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MAP ============ -->
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">Find Us</span>
+      <h2 class="section-title">Our Location</h2>
+      <p class="section-subtitle">Visit our distribution hub and showroom in Pune's industrial belt.</p>
+      <!-- Replace this placeholder with a real Google Maps <iframe> embed -->
+      <div class="map-embed reveal">
+        <div>
+          <i class="fa-solid fa-map-location-dot"></i>
+          <p><strong>Map Embed Placeholder</strong><br />Paste your Google Maps iframe here<br />Plot 24, Industrial Estate, Sector 9, Pune 411019</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="logo-mark"><i class="fa-solid fa-feather-pointed"></i></span>
+            <span><span class="logo-text">Falcon<span>Industries</span></span></span>
+          </a>
+          <p>Your authorized B2B partner for Festo pneumatic systems, Genetics equipment and industrial pole tools.</p>
+          <div class="foot-badges">
+            <span class="foot-badge">Festo Dealer</span>
+            <span class="foot-badge">Genetics Partner</span>
+            <span class="foot-badge">ISO 9001</span>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Brands</h4>
+          <ul class="footer-links">
+            <li><a href="festo.html">Festo Pneumatics</a></li>
+            <li><a href="genetics.html">Genetics Products</a></li>
+            <li><a href="products.html">Pole Tools</a></li>
+            <li><a href="products.html">FRL Units</a></li>
+            <li><a href="products.html">Valves &amp; Fittings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="contact-line"><i class="fa-solid fa-location-dot"></i><span>Plot 24, Industrial Estate, Sector 9, Pune 411019, India</span></div>
+          <div class="contact-line"><i class="fa-solid fa-phone"></i><span>+91 20 1234 5678</span></div>
+          <div class="contact-line"><i class="fa-solid fa-envelope"></i><span>sales@falconindustries.example</span></div>
+          <div class="social">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Falcon Industries. All rights reserved.</span>
+        <span>Festo&reg; and Genetics&reg; are trademarks of their respective owners.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
